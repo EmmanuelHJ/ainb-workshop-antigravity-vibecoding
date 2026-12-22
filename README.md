@@ -150,3 +150,8 @@ La skill debe exigir:
 
 Despues usa la skill secure-endpoint para corregir src/submit-endpoint.js y ejecuta npm test.
 ```
+
+## Tecnologías y estructura
+
+- **Lenguajes y herramientas:** JavaScript (ES modules), Node.js y JSON.
+- **Patrón observado:** Handler de endpoint desacoplado y pruebas automatizadas.
